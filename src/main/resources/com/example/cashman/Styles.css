@@ -1,0 +1,30 @@
+.root {
+    -fx-background-image: url("istockphoto.jpg");
+    -fx-background-repeat: no-repeat;
+    -fx-background-size: cover; /* Ensures the image covers the entire area */
+    -fx-background-position: center center;
+
+
+}
+
+.button {
+    -fx-background-color: #054C50;
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-pref-width: 120px;
+    -fx-pref-height: 40px;
+    -fx-background-radius: 6;
+}
+
+.button:hover {
+    -fx-background-color: #054C50;
+}
+
+.button:pressed {
+    -fx-background-color: #054C50;
+}
+
+.vbox {
+    -fx-padding: 20px;
+    -fx-alignment: center;
+}

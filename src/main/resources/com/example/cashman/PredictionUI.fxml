@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.cashman.PredictionController"
+      spacing="10" style="-fx-padding: 20;">
+
+    <Text text="Cash Flow Predictions" style="-fx-font-size: 24;"/>
+
+    <GridPane hgap="10" vgap="10">
+        <columnConstraints>
+            <ColumnConstraints halignment="RIGHT" minWidth="100"/>
+            <ColumnConstraints minWidth="200"/>
+        </columnConstraints>
+
+        <Label text="Entity:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="entityComboBox" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Forecast Months:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <Spinner fx:id="monthsSpinner" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Button fx:id="predict Button" text="Generate Predictions"
+                onAction="#handlePredict"
+                GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <LineChart fx:id="predictionChart" title="Cash Flow Forecast"
+               animated="false" legendVisible="true"
+               style="-fx-font-size: 14;">
+        <xAxis>
+            <NumberAxis label="Months Ahead"/>
+        </xAxis>
+        <yAxis>
+            <NumberAxis label="Amount (ZAR)"/>
+        </yAxis>
+    </LineChart>
+
+    <TableView fx:id="predictionTable" style="-fx-font-size: 14;">
+        <columns>
+            <TableColumn fx:id="dateColumn" text="Date" minWidth="150"/>
+            <TableColumn fx:id="amountColumn" text="Amount (ZAR)" minWidth="150"/>
+        </columns>
+    </TableView>
+</VBox>

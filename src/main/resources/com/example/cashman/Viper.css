@@ -1,0 +1,21 @@
+.root{
+    -fx-background-color: #617E80;
+}
+.button {
+    -fx-background-color: #054C50;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-pref-width: 90px;
+    -fx-pref-height: 40px;
+    -fx-background-radius: 6;
+}
+.label {
+    -fx-text-fill: black;
+    -fx-font-size: 18px;
+    -fx-font-weight: lighter;
+}
+.table-view {
+    -fx-background-color: lightgrey;
+    -fx-text-fill: black;
+    -fx-font-size: 12;
+}

@@ -1,0 +1,12 @@
+| Module                            | Description                                                                  |
+| --------------------------------- | ---------------------------------------------------------------------------- |
+| **1. User Management**            | Authentication, authorization, roles (Clerk, Supervisor, Treasurer, Auditor) |
+| **2. Budgeting & Forecasting**    | Capture municipal budgets, validate availability, monitor utilization        |
+| **3. Cash Management**            | Monitor bank accounts, cash flow projections, daily positions                |
+| **4. Deal Slip Management**       | Capture, approve, and store deal slips for deposits, borrowings, investments |
+| **5. Payments & Settlements**     | Payment instructions, batch processing, integration with banks               |
+| **6. Market Rates Module**        | Fetch FX and interest rates for deals via Bloomberg, SARB, or CSV uploads    |
+| **7. Reporting & Reconciliation** | Cash flow reports, audit logs, variance analysis, GL reconciliation          |
+| **8. Audit Trail & Compliance**   | Track user actions, compliance to MFMA, approvals, and exceptions            |
+| **9. Document Management**        | Attachments for deal slips, contracts, statements (PDFs, scans)              |
+| **10. Notifications & Workflow**  | Approval routing, status changes, email alerts                               |
